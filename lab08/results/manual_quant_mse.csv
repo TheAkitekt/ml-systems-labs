@@ -1,0 +1,4 @@
+bits,per_tensor_mse,per_channel_mse,mse_reduction_x
+8-bit (qmax=127),1.231863e-06,4.132253e-07,2.98
+4-bit (qmax=7),4.092684e-04,1.348208e-04,3.04
+2-bit (qmax=1),5.549094e-03,4.089729e-03,1.36

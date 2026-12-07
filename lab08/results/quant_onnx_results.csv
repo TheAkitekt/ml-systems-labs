@@ -1,0 +1,5 @@
+variant,backend,size_mb,lat_b1_ms,lat_b128_ms,test_acc
+Teacher FP32 (PyTorch),cpu-fp32,3.8086,0.5669,11.5916,0.921
+Teacher Dynamic INT8 (Linear),fbgemm,1.2219,0.7198,10.7543,0.9208
+Teacher Static INT8 (Conv+Linear),fbgemm,0.9678,0.39,4.6089,0.9204
+Teacher FP32 (ONNX Runtime),onnxruntime-cpu,3.8067,0.0941,3.5141,0.921

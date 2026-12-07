@@ -1,0 +1,8 @@
+variant,size_mb,lat_b1_ms,lat_b128_ms,test_acc
+1. Baseline Teacher (FP32),3.8086,0.587,11.5809,0.921
+2. Pruned 50% Struct (FP32),0.9569,0.4637,4.2666,0.9254
+3. Distilled Student (FP32),0.383,0.3184,3.688,0.9065
+4. Dynamic Quant (INT8 Lin),1.2218,0.7621,11.1002,0.9208
+5. Static Quant (INT8 Full),0.9676,0.4186,4.4874,0.9206
+6. Pruned 50% + Static INT8,0.2514,0.3642,2.4,0.9247
+7. Distilled + Static INT8,0.1054,0.2487,2.0585,0.906
