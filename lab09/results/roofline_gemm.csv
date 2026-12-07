@@ -1,0 +1,6 @@
+workload,op_intensity_flop_per_byte,median_ms,achieved_gflops,pct_peak_compute,regime
+GEMM 128x128,21.33,0.0493,85.16,12.6,Compute-bound
+GEMM 256x256,42.67,0.1186,282.92,41.9,Compute-bound
+GEMM 512x512,85.33,0.5042,532.35,78.8,Compute-bound
+GEMM 1024x1024,170.67,4.4187,486.0,72.0,Compute-bound
+GEMM 2048x2048,341.33,26.3667,651.57,96.5,Compute-bound

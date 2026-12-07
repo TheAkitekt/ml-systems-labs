@@ -1,0 +1,2 @@
+workload,op_intensity_flop_per_byte,median_ms,achieved_bw_gbs,pct_peak_bw_ddr5,achieved_gflops,regime
+"Vector Add (N=16,000,000)",0.0833,5.8256,32.96,42.9,2.75,Memory-bound

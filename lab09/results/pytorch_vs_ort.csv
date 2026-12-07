@@ -1,0 +1,5 @@
+batch_size,runtime,p50_ms,p95_ms,p99_ms,mean_ms,std_ms,diff_exceeds_noise
+1,PyTorch CPU,0.5994,0.7438,0.9207,0.6202,0.0776,9.23x std (YES)
+1,ONNX Runtime CPU,0.088,0.1013,0.1701,0.0929,0.0226,9.23x std (YES)
+128,PyTorch CPU,11.8668,13.2242,16.8218,12.0378,1.1534,10.28x std (YES)
+128,ONNX Runtime CPU,3.5233,3.8564,4.1639,3.539,0.195,10.28x std (YES)

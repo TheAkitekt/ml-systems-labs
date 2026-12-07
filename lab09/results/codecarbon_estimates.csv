@@ -1,0 +1,3 @@
+workload,duration_s,energy_kwh,emissions_kg_co2eq
+"Training (1 epoch, 60k samples, CPU)",19.301,3.479370e-04,2.203234e-04
+"Inference (1 pass, 10k samples, CPU)",1.925,3.686440e-05,2.334357e-05
