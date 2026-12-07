@@ -1,0 +1,3 @@
+timestamp,window,n_samples,ref_mean,window_mean,ks_stat,ks_pvalue,psi,alert_triggered
+2026-12-07T22:07:36.670016+00:00,Window 1: Normal Test Traffic,250,-0.0186,0.0224,0.088,0.28811,0.0948,False
+2026-12-07T22:07:36.675117+00:00,Window 2: Simulated Covariate Shift (+0.85),250,-0.0186,0.8724,0.788,2.5534e-77,9.6841,True

@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-07T22:07:36.670016+00:00", "window": "Window 1: Normal Test Traffic", "n_samples": 250, "ref_mean": -0.0186, "window_mean": 0.0224, "ks_stat": 0.088, "ks_pvalue": 0.28811, "psi": 0.0948, "alert_triggered": false}
+{"timestamp": "2026-12-07T22:07:36.675117+00:00", "window": "Window 2: Simulated Covariate Shift (+0.85)", "n_samples": 250, "ref_mean": -0.0186, "window_mean": 0.8724, "ks_stat": 0.788, "ks_pvalue": 2.5534e-77, "psi": 9.6841, "alert_triggered": true}
