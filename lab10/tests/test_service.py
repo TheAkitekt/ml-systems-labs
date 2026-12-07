@@ -99,5 +99,5 @@ def test_regression_accuracy_on_1000_test_images(tmp_path, monkeypatch):
                 correct += 1
 
     acc = correct / 1000.0
-    threshold = 0.9900  # Deliberate CI failure demo
+    threshold = 0.9210 - 0.02  # 0.9010
     assert acc >= threshold, f"Regression failed: accuracy {acc:.4f} < {threshold:.4f}"
